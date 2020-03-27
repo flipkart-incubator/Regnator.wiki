@@ -1,0 +1,1 @@
+![](https://github.com/flipkart-incubator/regnator/blob/master/docs/Regnator%20HLD.png)
